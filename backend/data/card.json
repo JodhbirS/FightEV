@@ -2,19 +2,73 @@
   {
     "fighter1": "Charles Oliveira",
     "fighter2": "Diego Lopes",
-    "odds1": -162,
-    "odds2": 126
+    "odds1": -154,
+    "odds2": 120
   },
   {
     "fighter1": "Brandon Moreno",
     "fighter2": "Charles Johnson",
-    "odds1": -220,
-    "odds2": 168
+    "odds1": -250,
+    "odds2": 190
+  },
+  {
+    "fighter1": "King Green",
+    "fighter2": "Jared Gordon",
+    "odds1": -265,
+    "odds2": 200
+  },
+  {
+    "fighter1": "Damian Pinas",
+    "fighter2": "Christopher Ewert",
+    "odds1": -1000,
+    "odds2": 560
   },
   {
     "fighter1": "Kyler Phillips",
     "fighter2": "Ethyn Ewing",
     "odds1": 215,
     "odds2": -290
+  },
+  {
+    "fighter1": "Chase Hooper",
+    "fighter2": "Chris Padilla",
+    "odds1": 150,
+    "odds2": -194
+  },
+  {
+    "fighter1": "Chris Guti\u00e9rrez",
+    "fighter2": "Cody Haddon",
+    "odds1": 255,
+    "odds2": -350
+  },
+  {
+    "fighter1": "Quentin Pasley",
+    "fighter2": "Junior Tafa",
+    "odds1": -370,
+    "odds2": 265
+  },
+  {
+    "fighter1": "Jacqueline Cavalcanti",
+    "fighter2": "Michelle Montague",
+    "odds1": 132,
+    "odds2": -170
+  },
+  {
+    "fighter1": "Malcolm Wellmaker",
+    "fighter2": "John Yannis",
+    "odds1": -170,
+    "odds2": 132
+  },
+  {
+    "fighter1": "Angela Hill",
+    "fighter2": "Shanelle Dyer",
+    "odds1": 210,
+    "odds2": -280
+  },
+  {
+    "fighter1": "Roque Concei\u00e7\u00e3o Jr.",
+    "fighter2": "Nilson Rojas",
+    "odds1": -230,
+    "odds2": 176
   }
 ]
